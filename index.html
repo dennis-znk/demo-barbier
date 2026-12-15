@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barbier am Tauberufer – Wertheim (Beispielseite)</title>
+<meta name="description" content="Beispielseite: Barbershop in der Wertheimer Altstadt. Haarschnitt, Bart, Nassrasur. Öffnungszeiten, Preise und Termin per Telefon.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/600.css">
+<style>
+:root{
+  --fluss:#24433C;      /* Main & Tauber */
+  --fluss-tief:#162B26;
+  --sandstein:#A23B2C;  /* Burg Wertheim */
+  --sandstein-hell:#E9CFC4;
+  --kalk:#F3F1EC;
+  --tinte:#1B1F1D;
+  --messing:#B38B3F;
+  --display:"Big Shoulders Display", "Arial Narrow", sans-serif;
+  --text:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--text);font-size:1.125rem;line-height:1.6;color:var(--tinte);background:var(--kalk)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--messing);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+
+/* Demo-Hinweis */
+.demo{background:var(--tinte);color:#d8dad6;font-size:.875rem;padding:.5rem 0;text-align:center}
+.demo strong{color:#fff;font-weight:600}
+
+/* Kopf */
+header.top{background:var(--fluss);color:var(--kalk)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;padding-bottom:1rem;gap:1rem}
+.logo{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:.01em;text-decoration:none}
+.logo span{color:var(--sandstein-hell)}
+nav a{margin-left:1.25rem;text-decoration:none;font-size:1rem;border-bottom:1px solid transparent}
+nav a:hover{border-bottom-color:var(--sandstein-hell)}
+
+/* Hero: Live-Status ist der Star */
+.hero{background:var(--fluss);color:var(--kalk);padding:3.5rem 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:end}
+.status-zeile{font-size:1.125rem;margin-bottom:.5rem;color:#cfd8d4}
+.status{font-family:var(--display);font-weight:800;line-height:.86;font-size:clamp(4.25rem,13vw,10.5rem);letter-spacing:-.005em}
+.status .zu{color:var(--sandstein-hell)}
+.status-sub{font-size:1.25rem;margin-top:1rem;max-width:30ch}
+.aktionen{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3.5rem}
+.btn{display:inline-block;font-family:var(--display);font-weight:600;font-size:1.35rem;letter-spacing:.02em;padding:.7rem 1.4rem;text-decoration:none;border:2px solid var(--kalk)}
+.btn-voll{background:var(--sandstein);border-color:var(--sandstein);color:#fff}
+.btn-voll:hover{background:#8a3125;border-color:#8a3125}
+.btn-rand:hover{background:var(--kalk);color:var(--fluss)}
+
+/* Stuhl-Ansicht rechts: Wartezeit als einfache Grafik */
+.platz{background:var(--fluss-tief);padding:1.75rem 1.75rem 2rem;border-top:6px solid var(--sandstein)}
+.platz h2{font-family:var(--display);font-weight:600;font-size:1.6rem;margin-bottom:.25rem}
+.platz p{font-size:1rem;color:#cfd8d4}
+.stuehle{display:flex;gap:.75rem;margin:1.25rem 0 .75rem}
+.stuhl{flex:1;height:4.5rem;border:2px solid #4c6b63;display:flex;align-items:flex-end;justify-content:center;padding-bottom:.4rem;font-size:.9rem;color:#cfd8d4}
+.stuhl.frei{border-color:var(--sandstein-hell);color:var(--kalk)}
+.platz small{font-size:.85rem;color:#9fb1ab}
+
+/* Preise wie ein Aushang */
+section{padding:5rem 0}
+h2.titel{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,6vw,4rem);line-height:.95;margin-bottom:1rem;color:var(--fluss)}
+.einleitung{max-width:42ch;margin-bottom:2.5rem}
+.preise{display:grid;grid-template-columns:1fr 1fr;gap:0 4rem}
+.preis{display:flex;align-items:baseline;gap:.5rem;padding:1rem 0;border-bottom:1px solid #cfccc3}
+.preis .name{font-weight:600}
+.preis .info{display:block;font-size:.95rem;font-style:italic;color:#555b57;font-weight:400}
+.preis .punkte{flex:1;border-bottom:2px dotted #b4b0a6;transform:translateY(-.3em);min-width:1rem}
+.preis .eur{font-family:var(--display);font-weight:800;font-size:1.9rem;color:var(--sandstein);white-space:nowrap}
+.hinweis{margin-top:2rem;font-size:1rem;color:#555b57;max-width:60ch}
+
+/* Über uns */
+.ueber{background:var(--sandstein-hell)}
+.ueber .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:3rem;align-items:start}
+.zitat{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;color:var(--sandstein)}
+.ueber p+p{margin-top:1rem}
+
+/* Anfahrt & Zeiten */
+.ort .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.zeiten{width:100%;border-collapse:collapse;font-size:1.05rem}
+.zeiten td{padding:.6rem 0;border-bottom:1px solid #cfccc3}
+.zeiten td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.zeiten tr.heute td{font-weight:600;color:var(--sandstein)}
+.zeiten tr.heute td:first-child::after{content:" (heute)";font-weight:400;font-style:italic}
+address{font-style:normal;margin-bottom:1.5rem}
+.karte{display:block;margin-top:1.5rem;background:var(--fluss);color:var(--kalk);padding:1.25rem;text-decoration:none}
+.karte svg{display:block;width:100%;height:auto}
+
+footer{background:var(--tinte);color:#b8bcb9;font-size:.95rem;padding:2.5rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+@media (max-width:820px){
+  nav{display:none}
+  .hero .wrap,.ueber .wrap,.ort .wrap{grid-template-columns:1fr;gap:2rem}
+  .preise{grid-template-columns:1fr}
+  .aktionen{margin-bottom:0}
+  .platz{margin:0 -1.5rem}
+  section{padding:3.5rem 0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .status{animation:auf .6s ease-out both}
+  @keyframes auf{from{opacity:0;transform:translateY(.15em)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+
+<div class="demo"><strong>Beispielseite:</strong> Dieser Betrieb ist erfunden. So könnte die Website für deinen Laden aussehen.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Barbier <span>am Tauberufer</span></a>
+    <nav aria-label="Hauptmenü">
+      <a href="#preise">Preise</a>
+      <a href="#ueber">Über uns</a>
+      <a href="#ort">Anfahrt &amp; Zeiten</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="status">
+  <div class="wrap">
+    <div>
+      <p class="status-zeile" id="status-zeile">Barbershop in der Wertheimer Altstadt</p>
+      <h1 class="status" id="status">Heute offen</h1>
+      <p class="status-sub" id="status-sub">Haarschnitt, Bart und Nassrasur. Termin per Anruf oder WhatsApp, samstags auch ohne.</p>
+      <div class="aktionen">
+        <a class="btn btn-voll" href="tel:+49934200000">Anrufen</a>
+        <a class="btn btn-rand" href="#preise">Preise ansehen</a>
+      </div>
+    </div>
+    <aside class="platz" aria-label="Zwei Stühle">
+      <h2>Zwei Stühle, kein Fließband</h2>
+      <p>Pro Schnitt planen wir 30 Minuten ein. Wer anruft, wartet nicht.</p>
+      <div class="stuehle" aria-hidden="true">
+        <div class="stuhl frei">Stuhl 1</div>
+        <div class="stuhl frei">Stuhl 2</div>
+      </div>
+      <small>Samstags 8 bis 14 Uhr: einfach vorbeikommen.</small>
+    </aside>
+  </div>
+</section>
+
+<section id="preise" aria-labelledby="preise-titel">
+  <div class="wrap">
+    <h2 class="titel" id="preise-titel">Preise</h2>
+    <p class="einleitung">Was hier steht, zahlst du. Keine Aufschläge für langes Haar, keine Extras an der Kasse.</p>
+    <div class="preise">
+      <div class="preis"><span><span class="name">Haarschnitt</span><span class="info">waschen, schneiden, stylen</span></span><span class="punkte"></span><span class="eur">24 €</span></div>
+      <div class="preis"><span><span class="name">Schnitt und Bart</span><span class="info">das Komplettpaket</span></span><span class="punkte"></span><span class="eur">32 €</span></div>
+      <div class="preis"><span><span class="name">Maschinenschnitt</span><span class="info">eine Länge, ohne Waschen</span></span><span class="punkte"></span><span class="eur">16 €</span></div>
+      <div class="preis"><span><span class="name">Bart trimmen</span><span class="info">Kontur mit dem Messer</span></span><span class="punkte"></span><span class="eur">12 €</span></div>
+      <div class="preis"><span><span class="name">Nassrasur</span><span class="info">heißes Tuch, Klinge, Balsam</span></span><span class="punkte"></span><span class="eur">22 €</span></div>
+      <div class="preis"><span><span class="name">Kinder bis 12</span><span class="info">auch mit Papa im Doppelpack</span></span><span class="punkte"></span><span class="eur">15 €</span></div>
+    </div>
+    <p class="hinweis">Bezahlen kannst du bar oder mit Karte. Gutscheine gibt es im Laden.</p>
+  </div>
+</section>
+
+<section class="ueber" id="ueber" aria-labelledby="ueber-titel">
+  <div class="wrap">
+    <p class="zitat" aria-hidden="true">Seit 2019 an der Tauber.</p>
+    <div>
+      <h2 class="titel" id="ueber-titel">Über uns</h2>
+      <p>Wir sind Mehmet und Jonas. Zwei Barbiere, ein kleiner Laden, fünf Minuten vom Marktplatz. Viele unserer Kunden kommen seit dem ersten Tag, manche inzwischen mit ihren Söhnen.</p>
+      <p>Wir schneiden klassisch und modern, mit Schere und Maschine. Wenn du nicht weißt, was du willst, reden wir kurz drüber. Wenn du es weißt, legen wir los.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ort" id="ort" aria-labelledby="ort-titel">
+  <div class="wrap">
+    <div>
+      <h2 class="titel" id="ort-titel">Anfahrt &amp; Zeiten</h2>
+      <address>
+        Barbier am Tauberufer<br>
+        Musterstraße 1, 97877 Wertheim<br>
+        Telefon und WhatsApp: <a href="tel:+49934200000">09342 / 00 00 00</a>
+      </address>
+      <p>Parken: Parkhaus am Bahnhof, von dort sind es vier Minuten zu Fuß über die Tauberbrücke.</p>
+    </div>
+    <div>
+      <table class="zeiten" aria-label="Öffnungszeiten">
+        <tbody id="zeiten"></tbody>
+      </table>
+      <a class="karte" href="https://www.openstreetmap.org/#map=17/49.7589/9.5170" rel="noopener">
+        <svg viewBox="0 0 400 150" role="img" aria-label="Skizze: Laden am Tauberufer, nahe der Mündung in den Main">
+          <path d="M0 40 C120 30 240 55 400 35" stroke="#7fa79c" stroke-width="16" fill="none"/>
+          <path d="M210 48 C220 80 230 110 260 150" stroke="#7fa79c" stroke-width="10" fill="none"/>
+          <text x="20" y="25" fill="#cfd8d4" font-family="Source Serif 4, serif" font-style="italic" font-size="14">Main</text>
+          <text x="270" y="130" fill="#cfd8d4" font-family="Source Serif 4, serif" font-style="italic" font-size="14">Tauber</text>
+          <circle cx="250" cy="95" r="9" fill="#A23B2C"/>
+          <text x="166" y="100" fill="#F3F1EC" font-family="Big Shoulders Display, sans-serif" font-weight="600" font-size="18">Wir</text>
+        </svg>
+        Auf der Karte öffnen
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Barbier am Tauberufer, Wertheim</span>
+    <span>Impressum und Datenschutz folgen auf der echten Seite</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 0 = Sonntag
+  var zeiten = {0:null,1:null,2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[8,14]};
+  var namen = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+  var jetzt = new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Berlin"}));
+  var tag = jetzt.getDay(), std = jetzt.getHours() + jetzt.getMinutes()/60;
+
+  var body = document.getElementById("zeiten");
+  [1,2,3,4,5,6,0].forEach(function(d){
+    var tr = document.createElement("tr");
+    if (d === tag) tr.className = "heute";
+    var z = zeiten[d];
+    tr.innerHTML = "<td>"+namen[d]+"</td><td>"+(z ? z[0]+" bis "+z[1]+" Uhr" : "geschlossen")+"</td>";
+    body.appendChild(tr);
+  });
+
+  function naechsterOffen(){
+    for (var i=1;i<=7;i++){ var d=(tag+i)%7; if (zeiten[d]) return [d,i]; }
+  }
+  var h = document.getElementById("status"), sub = document.getElementById("status-sub");
+  var z = zeiten[tag];
+  if (z && std >= z[0] && std < z[1]){
+    var rest = z[1] - std, s = Math.floor(rest), m = Math.round((rest - s)*60);
+    h.textContent = "Jetzt offen";
+    sub.textContent = "Heute bis " + z[1] + " Uhr. Noch " + (s ? s + " Std. " : "") + m + " Min.";
+  } else if (z && std < z[0]){
+    h.textContent = "Ab " + z[0] + " Uhr offen";
+    sub.textContent = "Heute von " + z[0] + " bis " + z[1] + " Uhr. Ruf gern schon vorher an.";
+  } else {
+    var n = naechsterOffen(), zn = zeiten[n[0]];
+    h.innerHTML = '<span class="zu">Gerade zu</span>';
+    sub.textContent = "Wieder offen " + (n[1] === 1 ? "morgen" : "am " + namen[n[0]]) + " ab " + zn[0] + " Uhr.";
+  }
+})();
+</script>
+</body>
+</html>
