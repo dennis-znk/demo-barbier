@@ -232,7 +232,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   if (z && std >= z[0] && std < z[1]){
     var rest = z[1] - std, s = Math.floor(rest), m = Math.round((rest - s)*60);
     h.textContent = "Jetzt offen";
-    sub.textContent = "Heute bis " + z[1] + " Uhr. Noch " + (s ? s + " Std. " : "") + m + " Min.";
+    sub.textContent = "Heute bis " + z[1] + " Uhr. Noch " + (s ? s + " Std. " : "") + m + " Min.";
   } else if (z && std < z[0]){
     h.textContent = "Ab " + z[0] + " Uhr offen";
     sub.textContent = "Heute von " + z[0] + " bis " + z[1] + " Uhr. Ruf gern schon vorher an.";
